@@ -1,0 +1,38 @@
+{
+  "id": 9,
+  "world": 3,
+  "world_name": "ساحل البحر الأحمر",
+  "name": "ميناء بورتسودان",
+  "subtitle": "مغامرة بحرية مع موسيقى خماسية وأصوات جديدة!",
+  "theme": "omdurman",
+  "weather": "night",
+  "music_file": "music_9.wav",
+  "end": 144,
+  "checkpoints": [72],
+  "gaps": [[18, 25], [44, 52], [78, 88], [108, 118]],
+  "platforms": [
+    {"kind": "raft", "x": 21.5, "y": 0.4, "w": 3.2, "range": 2.4, "speed": 2.0},
+    {"kind": "ledge", "x": 34, "y": 2.2, "w": 4.2},
+    {"kind": "break", "x": 46.5, "y": 0.8, "w": 3.0},
+    {"kind": "break", "x": 50.0, "y": 1.8, "w": 3.0},
+    {"kind": "spring", "x": 62, "y": 0},
+    {"kind": "ledge", "x": 67, "y": 3.2, "w": 4.0},
+    {"kind": "raft", "x": 83, "y": 0.8, "w": 3.4, "range": 2.8, "speed": 2.2},
+    {"kind": "pendulum", "x": 98, "y": 6.2},
+    {"kind": "raft", "x": 113, "y": 1.2, "w": 3.2, "range": 2.4, "speed": 2.3}
+  ],
+  "enemies": [
+    {"kind": "croc", "x": 12, "range": 2.5},
+    {"kind": "archer", "x": 34, "range": 1.2},
+    {"kind": "camel_rider", "x": 58, "range": 3.5},
+    {"kind": "falcon", "x": 92, "range": 3.5},
+    {"kind": "scorpion", "x": 124, "range": 3.0},
+    {"kind": "shield", "x": 134, "range": 2.5}
+  ],
+  "coins": [
+    [8,1.2],[21.5,2.0],[34,3.6],[46.5,2.2],[50,3.2],[62,2.6],[67,4.6],
+    [83,2.4],[98,1.6],[113,2.8],[125,1.6],[132,1.6],[138,2.2]
+  ],
+  "relic": [67, 5.2],
+  "boss_arena": null
+}
