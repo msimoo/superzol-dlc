@@ -1,0 +1,17 @@
+{
+  "news": "مرحباً بأبطال سوبر زول! مرحلة ميناء بورتسودان الجديدة بالموسيقى والأصوات جاهزة للتحميل الآن ⚓🎵",
+  "stages": [
+    {
+      "id": 9,
+      "name": "ميناء بورتسودان",
+      "world_name": "ساحل البحر الأحمر",
+      "subtitle": "مغامرة بحرية مع موسيقى خماسية وأصوات جديدة!",
+      "url": "https://raw.githubusercontent.com/msimoo/superzol-dlc/main/stage_portsudan.json",
+      "music_url": "https://raw.githubusercontent.com/msimoo/superzol-dlc/main/portsudan_music.wav",
+      "kill_sfx_urls": [
+        "https://raw.githubusercontent.com/msimoo/superzol-dlc/main/kill_portsudan_1.wav",
+        "https://raw.githubusercontent.com/msimoo/superzol-dlc/main/kill_portsudan_2.wav"
+      ]
+    }
+  ]
+}
