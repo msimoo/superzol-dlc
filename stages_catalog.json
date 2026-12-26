@@ -1,11 +1,19 @@
 {
-  "news": "مرحباً بأبطال سوبر زول! مرحلة ميناء بورتسودان الجديدة بالموسيقى والأصوات جاهزة للتحميل الآن ⚓🎵",
+  "news": "سوبر زول 7.0 وصل! أزياء سودانية كاملة، حبال تسلّق، عقبات جديدة، وأصوات احتفالية للفوز والقتل! 🇸🇩🔥",
+  "global_audio": {
+    "win_sfx_url": "https://raw.githubusercontent.com/msimoo/superzol-dlc/main/win_sudan_fanfare.wav",
+    "finish_sfx_url": "https://raw.githubusercontent.com/msimoo/superzol-dlc/main/finish_celebration.wav",
+    "kill_sfx_urls": [
+      "https://raw.githubusercontent.com/msimoo/superzol-dlc/main/kill_drum_1.wav",
+      "https://raw.githubusercontent.com/msimoo/superzol-dlc/main/kill_drum_2.wav"
+    ]
+  },
   "stages": [
     {
       "id": 9,
       "name": "ميناء بورتسودان",
       "world_name": "ساحل البحر الأحمر",
-      "subtitle": "مغامرة بحرية مع موسيقى خماسية وأصوات جديدة!",
+      "subtitle": "مغامرة بحرية مع موسيقى خماسية وحبال تسلّق وأصوات جديدة!",
       "url": "https://raw.githubusercontent.com/msimoo/superzol-dlc/main/stage_portsudan.json",
       "music_url": "https://raw.githubusercontent.com/msimoo/superzol-dlc/main/portsudan_music.wav",
       "kill_sfx_urls": [
